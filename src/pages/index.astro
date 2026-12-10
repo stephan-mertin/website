@@ -68,6 +68,15 @@ const schema = {
           <span>Stephan Mertin</span>
           <span>Ihr Reisebegleiter</span>
         </figcaption>
+        <div class="christmas-greeting" aria-label="Weihnachtsgruß">
+          <p>Wenn draußen leise Flocken fallen,<br />
+          wünsche ich frohe Weihnacht allen.<br />
+          Viel Freude, Glück und Sonnenschein<br />
+          sollen eure Begleiter sein!</p>
+          <p>Kommt gut ins neue Jahr hinein,<br />
+          voll Gesundheit und Glücklichsein!</p>
+          <p class="christmas-greeting-signoff">Frohe Weihnachten und einen guten Rutsch ins neue Jahr 2027!</p>
+        </div>
       </figure>
     </section>
 
@@ -407,6 +416,26 @@ const schema = {
     </section>
 
     <style>
+      .christmas-greeting {
+        width: min(100%, 560px);
+        margin: 1.25rem auto 0;
+        padding: 1.25rem 1rem;
+        border-radius: 14px;
+        background: #edf4fa;
+        color: #173b5c;
+        text-align: center;
+        line-height: 1.65;
+        font-size: 0.98rem;
+      }
+      .christmas-greeting p {
+        margin: 0 0 0.8rem;
+      }
+      .christmas-greeting p:last-child {
+        margin-bottom: 0;
+      }
+      .christmas-greeting-signoff {
+        font-weight: 700;
+      }
       .travel-program-tap-hint {
         margin: 0.9rem auto 0;
         padding: 0.85rem 1rem;
