@@ -417,15 +417,44 @@ const schema = {
 
     <style>
       .christmas-greeting {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
         width: min(100%, 560px);
         margin: 1.25rem auto 0;
-        padding: 1.25rem 1rem;
-        border-radius: 14px;
-        background: #edf4fa;
-        color: #173b5c;
+        padding: 1.5rem 1.1rem;
+        border: 1px solid #d9bd82;
+        border-radius: 16px;
+        background:
+          radial-gradient(circle at 12% 18%, rgb(255 255 255 / 78%) 0 2px, transparent 3px),
+          radial-gradient(circle at 82% 28%, rgb(255 255 255 / 65%) 0 2px, transparent 3px),
+          radial-gradient(circle at 68% 82%, rgb(255 255 255 / 60%) 0 2px, transparent 3px),
+          linear-gradient(145deg, #173f35 0%, #245746 52%, #12372f 100%);
+        box-shadow: 0 8px 24px rgb(22 54 43 / 18%);
+        color: #fffaf0;
         text-align: center;
-        line-height: 1.65;
+        line-height: 1.7;
         font-size: 0.98rem;
+      }
+      .christmas-greeting::before,
+      .christmas-greeting::after {
+        position: absolute;
+        z-index: -1;
+        color: rgb(255 255 255 / 24%);
+        font-size: 2rem;
+        line-height: 1;
+        pointer-events: none;
+      }
+      .christmas-greeting::before {
+        content: "❄";
+        top: 0.55rem;
+        left: 0.75rem;
+      }
+      .christmas-greeting::after {
+        content: "✦";
+        right: 0.85rem;
+        bottom: 0.55rem;
+        color: rgb(236 207 143 / 45%);
       }
       .christmas-greeting p {
         margin: 0 0 0.8rem;
@@ -434,6 +463,8 @@ const schema = {
         margin-bottom: 0;
       }
       .christmas-greeting-signoff {
+        padding-top: 0.35rem;
+        color: #f5dfad;
         font-weight: 700;
       }
       .travel-program-tap-hint {
