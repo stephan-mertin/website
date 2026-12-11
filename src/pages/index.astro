@@ -77,6 +77,14 @@ const schema = {
           voll Gesundheit und Glücklichsein!</p>
           <p class="christmas-greeting-signoff">Frohe Weihnachten und einen guten Rutsch ins neue Jahr 2027!</p>
         </div>
+        <img
+          class="christmas-gifts-image"
+          src={`${base}/Screenshot_20261211_105055_ChatGPT.jpg`}
+          alt="Vorweihnachtlicher Überraschungsbesuch in Rothenburg OL. und Niesky mit Weihnachtsgeschenken"
+          loading="lazy"
+          width="1536"
+          height="1024"
+        />
       </figure>
     </section>
 
@@ -462,6 +470,15 @@ const schema = {
       .christmas-greeting p:last-child {
         margin-bottom: 0;
       }
+      .christmas-gifts-image {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin-top: 1.25rem;
+        border-radius: 1.25rem;
+        box-shadow: 0 0.75rem 2rem rgba(12, 31, 65, .16);
+      }
+
       .christmas-greeting-signoff {
         padding-top: 0.35rem;
         color: #f5dfad;
