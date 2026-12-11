@@ -81,7 +81,9 @@ const schema = {
           class="christmas-gifts-image"
           src={`${base}/Screenshot_20261211_105055_ChatGPT.jpg`}
           alt="Vorweihnachtlicher Überraschungsbesuch in Rothenburg OL. und Niesky mit Weihnachtsgeschenken"
-          loading="lazy"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
           width="1536"
           height="1024"
         />
