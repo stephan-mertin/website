@@ -24,7 +24,7 @@ const calendar = months.map((month) => ({
   offers: [
     ...(publishedOffers[month] ?? []),
     ...(publishedOffers[month]
-      ? [{ name: "Weiteres Angebot", date: "Termin folgt", places: month === "März" ? "Platzmangel folgt" : "Platzangabe folgt", placeholder: true }]
+      ? [{ name: "Weiteres Angebot", date: "Termin folgt", places: "Platzangabe folgt", placeholder: true }]
       : [
           { name: "Weiteres Angebot", date: "Termin folgt", places: "Platzangabe folgt", placeholder: true },
           { name: "Weiteres Angebot", date: "Termin folgt", places: "Platzangabe folgt", placeholder: true },
