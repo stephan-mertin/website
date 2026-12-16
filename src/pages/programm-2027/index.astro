@@ -71,7 +71,13 @@ const calendar = months.map((month) => ({
                     {offers.map((offer) => (
                       <article class:list={["multi-event-card", { "placeholder-card": offer.placeholder }]}>
                         <div class="multi-event-top">
-                          {month === "März" && offer.name === "Frauentag in Dresden – Boulevardtheater" ? (
+                          {month === "Januar" && offer.name === "Bretterknaller – Legenden-Fußballturnier in Cottbus" ? (
+                            <a class="march-event-link" href="../programm-2027/bretterknaller-cottbus/" aria-label="Januar 2027: Bretterknaller – Veranstaltungsplakat ansehen">
+                              <span class="march-event-icon" aria-hidden="true">🗓️</span>
+                              <span class="march-event-label">JANUAR 2027 · BRETTERKNALLER</span>
+                              <span class="march-event-action">Plakat ansehen ↗</span>
+                            </a>
+                          ) : month === "März" && offer.name === "Frauentag in Dresden – Boulevardtheater" ? (
                             <a class="march-event-link" href="../programm-2027/maedelsabend-dresden/" aria-label="März 2027: Mädelsabend – Veranstaltungscover ansehen">
                               <span class="march-event-icon" aria-hidden="true">🗓️</span>
                               <span class="march-event-label">MÄRZ 2027 · MÄDELSABEND</span>
