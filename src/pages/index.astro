@@ -47,6 +47,12 @@ const schema = {
   schema={schema}
 >
   <main>
+    <div class="program-top-cta">
+      <a href={`${base}/programm-2027/`} aria-label="Programm 2027 öffnen">
+        <span class="program-top-cta-title">📅 PROGRAMM 2027</span>
+        <span class="program-top-cta-subtitle">Jetzt Veranstaltungen und Reisen entdecken <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">Gemeinsam die Welt entdecken</p>
@@ -426,6 +432,43 @@ const schema = {
     </section>
 
     <style>
+      .program-top-cta {
+        width: min(100% - 2rem, 1120px);
+        margin: 1.25rem auto 1.5rem;
+        text-align: center;
+      }
+      .program-top-cta a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.3rem;
+        min-height: 76px;
+        padding: 1rem 1.25rem;
+        border: 2px solid #f4a340;
+        border-radius: 16px;
+        background: linear-gradient(110deg, #f28c28 0%, #e85d24 100%);
+        box-shadow: 0 7px 18px rgb(172 77 25 / 22%);
+        color: #fff;
+        text-decoration: none;
+        transition: transform 160ms ease, box-shadow 160ms ease;
+      }
+      .program-top-cta a:hover,
+      .program-top-cta a:focus-visible {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgb(172 77 25 / 30%);
+        outline: 3px solid #173b5c;
+        outline-offset: 3px;
+      }
+      .program-top-cta-title {
+        font-size: clamp(1.2rem, 4vw, 1.65rem);
+        font-weight: 800;
+        letter-spacing: 0.04em;
+      }
+      .program-top-cta-subtitle {
+        font-size: 0.95rem;
+        font-weight: 600;
+      }
       .christmas-greeting {
         position: relative;
         isolation: isolate;
