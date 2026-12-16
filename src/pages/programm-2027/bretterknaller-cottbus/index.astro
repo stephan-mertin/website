@@ -1,0 +1,50 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+
+<Layout
+  title="12. Bretterknaller – Turnier der Traditionsmannschaften | 8. Januar 2027"
+  description="12. Bretterknaller – Turnier der Traditionsmannschaften am Freitag, 8. Januar 2027 in der Lausitz Arena Cottbus."
+  page="legal"
+  image="/bretterknaller-2027.webp"
+  imageAlt="Plakat zum 12. Bretterknaller, Turnier der Traditionsmannschaften am 8. Januar 2027 in der Lausitz Arena Cottbus."
+>
+  <main class="event-detail">
+    <a class="back-link" href={`${base}/programm-2027/`}>← Zurück zum Programm 2027</a>
+    <h1>12. Bretterknaller</h1>
+    <p class="intro">Turnier der Traditionsmannschaften</p>
+    <figure class="poster">
+      <img
+        src={`${base}/bretterknaller-2027.webp`}
+        alt="Veranstaltungsplakat: 12. Bretterknaller – Turnier der Traditionsmannschaften, Freitag 8. Januar 2027, Lausitz Arena Cottbus, Beginn 18 Uhr, Einlass 16:30 Uhr."
+        width="1536"
+        height="856"
+        fetchpriority="high"
+        decoding="async"
+      />
+    </figure>
+    <section class="event-info" aria-label="Veranstaltungsdaten">
+      <p><strong>Freitag, 8. Januar 2027</strong></p>
+      <p><strong>Ort:</strong> Lausitz Arena Cottbus</p>
+      <p><strong>Beginn:</strong> 18:00 Uhr</p>
+      <p><strong>Einlass:</strong> 16:30 Uhr</p>
+      <p><strong>Teilnahme:</strong> Noch 4 Plätze frei</p>
+    </section>
+    <a class="back-link bottom-link" href={`${base}/programm-2027/`}>← Zurück zum Programm 2027</a>
+  </main>
+  <style>
+    .event-detail { max-width: 58rem; margin: 0 auto; padding: 2rem 1rem 5rem; }
+    .back-link { display: inline-flex; padding: .8rem 1.15rem; border-radius: 999px; background: #0c3b6d; color: #fff; font-weight: 800; text-decoration: none; }
+    .back-link:hover, .back-link:focus-visible { background: #087e8b; }
+    h1 { margin: 2rem 0 .5rem; color: #0c3b6d; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.2rem, 6vw, 4.5rem); line-height: 1.05; text-align: center; }
+    .intro { margin: 0 0 1.5rem; color: #087e8b; font-size: clamp(1.15rem, 3vw, 1.6rem); font-weight: 800; text-align: center; }
+    .poster { margin: 0 auto; max-width: 58rem; }
+    .poster img { display: block; width: 100%; height: auto; border-radius: 1rem; box-shadow: 0 1rem 2.5rem rgb(12 59 109 / 18%); }
+    .event-info { max-width: 58rem; margin: 1.5rem auto 0; padding: 1.4rem; border-radius: 1rem; background: #eaf3f9; color: #17324d; line-height: 1.65; }
+    .event-info p { margin: 0 0 .7rem; }
+    .event-info p:last-child { margin-bottom: 0; }
+    .bottom-link { margin-top: 1.5rem; }
+  </style>
+</Layout>
