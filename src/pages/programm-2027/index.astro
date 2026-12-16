@@ -72,7 +72,11 @@ const calendar = months.map((month) => ({
                       <article class:list={["multi-event-card", { "placeholder-card": offer.placeholder }]}>
                         <div class="multi-event-top">
                           {month === "März" && offer.name === "Frauentag in Dresden – Boulevardtheater" ? (
-                            <a class="offer-name march-event-link" href="../programm-2027/maedelsabend-dresden/"> {offer.name} ↗</a>
+                            <a class="march-event-link" href="../programm-2027/maedelsabend-dresden/" aria-label="März 2027: Mädelsabend – Veranstaltungscover ansehen">
+                              <span class="march-event-icon" aria-hidden="true">🗓️</span>
+                              <span class="march-event-label">MÄRZ 2027 · MÄDELSABEND</span>
+                              <span class="march-event-action">Cover ansehen ↗</span>
+                            </a>
                           ) : (
                             <strong class="offer-name">{offer.name}</strong>
                           )}
@@ -136,8 +140,11 @@ const calendar = months.map((month) => ({
     .month-row-12 td, .month-cell-12 { background: #e5eff9; }
     .offer-name, .offer-date { color: #087e8b; font-weight: 800; }
     .offer-name { letter-spacing: .01em; }
-    .march-event-link { display: inline-block; color: #a20d59; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
-    .march-event-link:hover, .march-event-link:focus-visible { color: #e33b83; }
+    .march-event-link { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .45rem .65rem; width: fit-content; padding: .55rem .8rem; border: 2px solid #c21868; border-radius: .75rem; color: #8e104d; background: #fff0f6; font-weight: 900; text-decoration: none; box-shadow: 0 2px 7px rgb(142 16 77 / 12%); }
+    .march-event-icon { font-size: 1.35rem; line-height: 1; }
+    .march-event-label { letter-spacing: .035em; }
+    .march-event-action { padding-left: .55rem; border-left: 1px solid rgb(142 16 77 / 35%); font-size: .82rem; text-decoration: underline; text-underline-offset: .15em; }
+    .march-event-link:hover, .march-event-link:focus-visible { color: #fff; background: #a20d59; outline: 3px solid #f5b5d1; outline-offset: 2px; }
     .event-date { flex: 0 0 auto; color: #087e8b; font-weight: 800; white-space: nowrap; }
     .multi-events-cell { padding: .8rem 1rem; }
     .multi-event-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .75rem; }
