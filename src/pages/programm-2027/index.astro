@@ -71,7 +71,11 @@ const calendar = months.map((month) => ({
                     {offers.map((offer) => (
                       <article class:list={["multi-event-card", { "placeholder-card": offer.placeholder }]}>
                         <div class="multi-event-top">
-                          <strong class="offer-name">{offer.name}</strong>
+                          {month === "März" && offer.name === "Frauentag in Dresden – Boulevardtheater" ? (
+                            <a class="offer-name march-event-link" href="../programm-2027/maedelsabend-dresden/"> {offer.name} ↗</a>
+                          ) : (
+                            <strong class="offer-name">{offer.name}</strong>
+                          )}
                           <span class="event-date">{offer.date}</span>
                         </div>
                         <span class:list={["places-available", { "sold-out": offer.soldOut, "placeholder-text": offer.placeholder, "has-number": /\d|\bein\b|\beins\b|\bzwei\b|\bdrei\b|\bvier\b|\bfünf\b|\bsechs\b|\bsieben\b|\bacht\b|\bneun\b|\bzehn\b/i.test(offer.places) && !offer.placeholder }]}>{offer.places}</span>
@@ -132,6 +136,8 @@ const calendar = months.map((month) => ({
     .month-row-12 td, .month-cell-12 { background: #e5eff9; }
     .offer-name, .offer-date { color: #087e8b; font-weight: 800; }
     .offer-name { letter-spacing: .01em; }
+    .march-event-link { display: inline-block; color: #a20d59; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+    .march-event-link:hover, .march-event-link:focus-visible { color: #e33b83; }
     .event-date { flex: 0 0 auto; color: #087e8b; font-weight: 800; white-space: nowrap; }
     .multi-events-cell { padding: .8rem 1rem; }
     .multi-event-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .75rem; }
