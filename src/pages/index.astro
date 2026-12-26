@@ -52,7 +52,7 @@ const schema = {
         <span class="program-top-cta-title">📅 PROGRAMM 2027</span>
         <span class="program-top-cta-subtitle">Jetzt Veranstaltungen und Reisen entdecken <span aria-hidden="true">→</span></span>
       </a>
-      <a class="explainer-top-button" href="#erklaervideo" aria-label="Erklärvideo Begleitet Reisen ansehen">
+      <a class="explainer-top-button" href={`${base}/erklaervideo/`} target="_blank" rel="noopener noreferrer" aria-label="Erklärvideo Begleitet Reisen in neuem Fenster öffnen">
         <span>▶ ERKLÄRVIDEO</span>
         <small>So funktioniert Ihre Reisebegleitung</small>
       </a>
@@ -133,20 +133,6 @@ const schema = {
           <strong>Meine Überzeugung: Nicht die Einschränkung steht im Mittelpunkt,
           sondern der Mensch mit seinen Wünschen, Interessen und persönlichen Stärken.</strong>
         </p>
-      </div>
-    </section>
-
-    <section id="erklaervideo" class="homepage-explainer-video" aria-labelledby="erklaervideo-title">
-      <div class="homepage-explainer-heading">
-        <p class="eyebrow">In wenigen Minuten erklärt</p>
-        <h2 id="erklaervideo-title">So funktioniert Begleitet Reisen</h2>
-        <p>Erfahren Sie Schritt für Schritt, wie wir gemeinsam Ihre Reise planen.</p>
-      </div>
-      <div class="homepage-explainer-frame">
-        <video controls playsinline preload="metadata" aria-label="Erklärvideo Begleitet Reisen">
-          <source src={`${base}/1000531278_kleiner.mp4`} type="video/mp4" />
-          Ihr Browser unterstützt dieses Video leider nicht.
-        </video>
       </div>
     </section>
 
