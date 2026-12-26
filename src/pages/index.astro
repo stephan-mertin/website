@@ -52,6 +52,10 @@ const schema = {
         <span class="program-top-cta-title">📅 PROGRAMM 2027</span>
         <span class="program-top-cta-subtitle">Jetzt Veranstaltungen und Reisen entdecken <span aria-hidden="true">→</span></span>
       </a>
+      <a class="explainer-top-button" href="#erklaervideo" aria-label="Erklärvideo Begleitet Reisen ansehen">
+        <span>▶ ERKLÄRVIDEO</span>
+        <small>So funktioniert Ihre Reisebegleitung</small>
+      </a>
     </div>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
@@ -129,6 +133,20 @@ const schema = {
           <strong>Meine Überzeugung: Nicht die Einschränkung steht im Mittelpunkt,
           sondern der Mensch mit seinen Wünschen, Interessen und persönlichen Stärken.</strong>
         </p>
+      </div>
+    </section>
+
+    <section id="erklaervideo" class="homepage-explainer-video" aria-labelledby="erklaervideo-title">
+      <div class="homepage-explainer-heading">
+        <p class="eyebrow">In wenigen Minuten erklärt</p>
+        <h2 id="erklaervideo-title">So funktioniert Begleitet Reisen</h2>
+        <p>Erfahren Sie Schritt für Schritt, wie wir gemeinsam Ihre Reise planen.</p>
+      </div>
+      <div class="homepage-explainer-frame">
+        <video controls playsinline preload="metadata" aria-label="Erklärvideo Begleitet Reisen">
+          <source src={`${base}/1000531278_kleiner.mp4`} type="video/mp4" />
+          Ihr Browser unterstützt dieses Video leider nicht.
+        </video>
       </div>
     </section>
 
@@ -452,6 +470,46 @@ const schema = {
         color: #fff;
         text-decoration: none;
         transition: transform 160ms ease, box-shadow 160ms ease;
+      }
+      .program-top-cta .explainer-top-button {
+        margin-top: 0.65rem;
+        border-color: #173b5c;
+        background: linear-gradient(110deg, #173b5c 0%, #24577f 100%);
+        box-shadow: 0 7px 18px rgb(23 59 92 / 20%);
+      }
+      .program-top-cta .explainer-top-button span {
+        font-size: 1.15rem;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+      }
+      .program-top-cta .explainer-top-button small {
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .homepage-explainer-video {
+        padding: clamp(2.5rem, 6vw, 4rem) 1.25rem;
+        background: #f3f7fa;
+      }
+      .homepage-explainer-heading {
+        max-width: 800px;
+        margin: 0 auto 1.5rem;
+        text-align: center;
+      }
+      .homepage-explainer-frame {
+        max-width: 900px;
+        margin: 0 auto;
+        overflow: hidden;
+        border-radius: 14px;
+        background: #102334;
+        box-shadow: 0 8px 24px rgb(23 50 77 / 12%);
+      }
+      .homepage-explainer-frame video {
+        display: block;
+        width: 100%;
+        max-height: 70vh;
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+        background: #102334;
       }
       .program-top-cta a:hover,
       .program-top-cta a:focus-visible {
