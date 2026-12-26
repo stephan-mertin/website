@@ -1,0 +1,39 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+
+<Layout
+  title="Erklärvideo – So funktioniert Begleitet Reisen | Stephan Mertin"
+  description="Das Erklärvideo zeigt Schritt für Schritt, wie eine gemeinsame Reise mit Begleitet Reisen geplant wird."
+  page="legal"
+>
+  <main class="explainer-page">
+    <a class="back-link" href={`${base}/`}>← Zurück zur Startseite</a>
+    <header>
+      <p class="eyebrow">Begleitet Reisen · Stephan Mertin</p>
+      <h1>So funktioniert <em>Begleitet Reisen</em></h1>
+      <p>In diesem Video erfahren Sie Schritt für Schritt, wie wir gemeinsam Ihre Reise planen.</p>
+    </header>
+    <div class="video-frame">
+      <video controls playsinline preload="metadata" aria-label="Erklärvideo Begleitet Reisen">
+        <source src={`${base}/1000531278_kleiner.mp4`} type="video/mp4" />
+        Ihr Browser unterstützt dieses Video leider nicht.
+      </video>
+    </div>
+  </main>
+
+  <style>
+    .explainer-page { max-width: 64rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; }
+    .back-link { display: inline-flex; margin-bottom: 2rem; color: #0c3b6d; font-weight: 700; text-decoration: none; }
+    .back-link:hover { text-decoration: underline; }
+    header { max-width: 48rem; margin: 0 auto 2rem; text-align: center; }
+    .eyebrow { color: #087e8b; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: .75rem 0 1rem; color: #0c3b6d; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 400; line-height: 1.1; }
+    h1 em { color: #f26c03; }
+    header > p:last-child { color: #405b72; font-size: 1.08rem; line-height: 1.65; }
+    .video-frame { overflow: hidden; border-radius: 1rem; background: #102334; box-shadow: 0 1rem 2.5rem rgb(12 59 109 / 16%); }
+    video { display: block; width: 100%; max-height: 78vh; aspect-ratio: 16 / 9; object-fit: contain; background: #102334; }
+  </style>
+</Layout>
