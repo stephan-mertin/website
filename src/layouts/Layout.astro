@@ -129,38 +129,63 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       </script>
     )}
     <style>
-      .home-brand-column { display: flex; flex-direction: column; align-items: flex-start; flex: 0 0 auto; max-width: 48%; }
-      .home-main-heading { width: 100%; margin: 1.25rem 0 0; color: #0c3b6d; font-family: Georgia, "Times New Roman", serif; font-size: clamp(4.6rem, 8vw, 7.5rem); font-weight: 400; line-height: .78; letter-spacing: -.07em; text-align: center; }
-      .home-main-heading span { display: block; margin-top: .35em; color: #e87524; font-family: "Brush Script MT", "Segoe Script", "URW Chancery L", cursive; font-size: 2em; font-style: italic; font-weight: 700; line-height: .9; letter-spacing: 0; }
-      .home-header-content { flex: 1; min-width: 0; padding-left: clamp(1rem, 3vw, 2.5rem); }
-      .home-header-nav { display: flex; flex-wrap: wrap; gap: .65rem; }
-      .home-header-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 64px; padding: 1rem 1.4rem; border-radius: 999px; color: #fff; font-size: 1rem; font-weight: 800; letter-spacing: .025em; text-align: center; text-decoration: none; box-shadow: 0 4px 12px rgb(12 59 109 / 14%); }
-      .home-header-nav .nav-pictogram { width: 1.8rem; height: 1.8rem; flex: 0 0 auto; margin-right: .7rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-      .home-header-nav a:hover, .home-header-nav a:focus-visible { transform: translateY(-2px); outline: 3px solid #e8a34c; outline-offset: 2px; }
-      .nav-explainer { background: #173b5c; }
-      .nav-configurator { background: #087e8b; }
-      .nav-program { background: #e87524; }
-      @media (max-width: 900px) {
-        .site-header { min-height: auto; align-items: flex-start; gap: 1.25rem; padding-block: 1.25rem 2rem; }
-        .home-brand-column { max-width: 23%; }
-        .brand img { width: clamp(7rem, 16vw, 9.5rem); height: clamp(7rem, 16vw, 9.5rem); }
-        .home-header-content { padding-left: 0; }
-        .home-header-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; }
-        .home-header-nav a { min-height: 4.2rem; padding: .65rem .45rem; border-radius: 1.1rem; font-size: clamp(.62rem, 1.3vw, .82rem); line-height: 1.2; }
-        .home-header-nav .nav-pictogram { width: 1.45rem; height: 1.45rem; margin-right: .4rem; }
-        .home-main-heading { margin-top: 1.2rem; font-size: clamp(2.65rem, 5.4vw, 4.1rem); line-height: .9; letter-spacing: -.055em; }
-        .home-main-heading span { margin-top: .3em; font-size: 1.55em; line-height: .92; }
+      /* Einheitlicher Kopfbereich auf Smartphone und PC */
+      .site-header {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        align-items: start;
+        gap: .8rem;
+        min-height: auto;
+        padding-block: 1rem 1.5rem;
       }
-      @media (max-width: 600px) {
-        .site-header { display: grid; grid-template-columns: 1fr; gap: .8rem; padding-block: 1rem 1.5rem; }
-        .home-brand-column { max-width: none; align-items: center; }
-        .brand img { width: 7.5rem; height: 7.5rem; }
-        .home-header-content { width: 100%; }
-        .home-header-nav { gap: .4rem; }
-        .home-header-nav a { min-height: 4.6rem; flex-direction: column; gap: .35rem; padding: .55rem .25rem; border-radius: .9rem; font-size: clamp(.55rem, 2.2vw, .72rem); }
-        .home-header-nav .nav-pictogram { width: 1.35rem; height: 1.35rem; margin: 0; }
-        .home-main-heading { margin-top: 1.1rem; font-size: clamp(1.7rem, 6.2vw, 2.5rem); line-height: .98; letter-spacing: -.05em; }
-        .home-main-heading span { margin-top: .3em; font-size: 1.45em; line-height: .95; }
+      .home-brand-column { display: flex; flex-direction: column; align-items: center; max-width: none; }
+      .brand { justify-content: center; }
+      .brand img { width: 7.5rem; height: 7.5rem; object-fit: cover; }
+      .home-header-content { width: 100%; min-width: 0; padding-left: 0; }
+      .home-header-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
+      .home-header-nav a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: .35rem;
+        min-height: 4.6rem;
+        padding: .55rem .25rem;
+        border-radius: .9rem;
+        font-size: clamp(.62rem, 1.15vw, .82rem);
+        line-height: 1.2;
+      }
+      .home-header-nav .nav-pictogram { width: 1.4rem; height: 1.4rem; margin: 0; }
+      .home-main-heading {
+        width: 100%;
+        margin: 1.1rem 0 0;
+        color: #0c3b6d;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(2.2rem, 5vw, 3.4rem);
+        font-weight: 400;
+        line-height: .98;
+        letter-spacing: -.05em;
+        text-align: center;
+      }
+      .home-main-heading span {
+        display: block;
+        margin-top: .3em;
+        color: #e87524;
+        font-family: "Brush Script MT", "Segoe Script", "URW Chancery L", cursive;
+        font-size: 1.45em;
+        font-style: italic;
+        font-weight: 700;
+        line-height: .95;
+        letter-spacing: 0;
+      }
+      @media (min-width: 900px) {
+        .site-header { padding-block: 1.5rem 2rem; }
+        .brand img { width: 8.5rem; height: 8.5rem; }
+        .home-header-nav { gap: .65rem; }
+        .home-header-nav a { min-height: 5rem; font-size: .9rem; }
+        .home-main-heading { margin-top: 1.35rem; font-size: clamp(3rem, 4.2vw, 4rem); }
+        .home-main-heading span { font-size: 1.45em; }
       }
       .visitor-counter {
         color: #0c3b6d;
