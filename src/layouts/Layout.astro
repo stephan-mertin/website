@@ -64,9 +64,13 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       {page !== "home" ? (
         <a class="back-link" href={homeUrl}>Zurück zur Startseite</a>
       ) : (
-        <div class="header-contact">
-          <p><span>Persönlich begleitet</span>Über 35 Jahre Erfahrung</p>
-          <a href={`${base}/reisekonfigurator/`}>Reise konfigurieren</a>
+        <div class="home-header-content">
+          <h1>Gemeinsam die Welt entdecken,<br /><span>Begleitet Reisen</span></h1>
+          <nav class="home-header-nav" aria-label="Hauptnavigation">
+            <a class="nav-explainer" href={`${base}/erklaervideo/`}>ERKLÄRVIDEO</a>
+            <a class="nav-configurator" href={`${base}/reisekonfigurator/`}>REISEKONFIGURATOR</a>
+            <a class="nav-program" href={`${base}/programm-2027/`}>PROGRAMM 2027</a>
+          </nav>
         </div>
       )}
     </header>
@@ -123,6 +127,27 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       </script>
     )}
     <style>
+      .home-header-content { flex: 1; min-width: 0; padding-left: clamp(1rem, 4vw, 3.5rem); }
+      .home-header-content h1 { margin: 0 0 1.4rem; color: #0c3b6d; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.7rem, 3.5vw, 3.2rem); font-weight: 700; line-height: 1.12; }
+      .home-header-content h1 span { color: #e87524; }
+      .home-header-nav { display: flex; flex-wrap: wrap; gap: .65rem; }
+      .home-header-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .75rem 1rem; border-radius: 999px; color: #fff; font-size: .82rem; font-weight: 800; letter-spacing: .025em; text-align: center; text-decoration: none; box-shadow: 0 4px 12px rgb(12 59 109 / 14%); }
+      .home-header-nav a:hover, .home-header-nav a:focus-visible { transform: translateY(-2px); outline: 3px solid #e8a34c; outline-offset: 2px; }
+      .nav-explainer { background: #173b5c; }
+      .nav-configurator { background: #087e8b; }
+      .nav-program { background: #e87524; }
+      @media (max-width: 760px) {
+        .site-header { min-height: auto; align-items: center; gap: .8rem; padding-block: 1rem; }
+        .brand img { width: clamp(5.5rem, 24vw, 8rem); height: clamp(5.5rem, 24vw, 8rem); }
+        .home-header-content { padding-left: .25rem; }
+        .home-header-content h1 { margin-bottom: .85rem; font-size: clamp(1.25rem, 4.5vw, 2rem); }
+        .home-header-nav { gap: .4rem; }
+        .home-header-nav a { min-height: 38px; padding: .55rem .65rem; font-size: .65rem; }
+      }
+      @media (max-width: 420px) {
+        .site-header { width: min(100% - 1rem, 76rem); }
+        .home-header-nav { flex-direction: column; align-items: stretch; }
+      }
       .visitor-counter {
         color: #0c3b6d;
         text-align: center;
