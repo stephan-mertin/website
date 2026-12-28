@@ -67,9 +67,9 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
         <div class="home-header-content">
           <h1>Gemeinsam die Welt entdecken,<br /><span>Begleitet Reisen</span></h1>
           <nav class="home-header-nav" aria-label="Hauptnavigation">
-            <a class="nav-explainer" href={`${base}/erklaervideo/`}><span class="nav-pictogram" aria-hidden="true">🎬</span>ERKLÄRVIDEO</a>
-            <a class="nav-configurator" href={`${base}/reisekonfigurator/`}><span class="nav-pictogram" aria-hidden="true">🧭</span>REISEKONFIGURATOR</a>
-            <a class="nav-program" href={`${base}/programm-2027/`}><span class="nav-pictogram" aria-hidden="true">📅</span>PROGRAMM 2027</a>
+            <a class="nav-explainer" href={`${base}/erklaervideo/`}><svg class="nav-pictogram" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m10 9 5 3-5 3z" /></svg>ERKLÄRVIDEO</a>
+            <a class="nav-configurator" href={`${base}/reisekonfigurator/`}><svg class="nav-pictogram" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8z" /></svg>REISEKONFIGURATOR</a>
+            <a class="nav-program" href={`${base}/programm-2027/`}><svg class="nav-pictogram" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2m-8 3h2" /></svg>PROGRAMM 2027</a>
           </nav>
         </div>
       )}
@@ -131,8 +131,8 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       .home-header-content h1 { margin: 0 0 1.4rem; color: #0c3b6d; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.7rem, 3.5vw, 3.2rem); font-weight: 700; line-height: 1.12; }
       .home-header-content h1 span { color: #e87524; }
       .home-header-nav { display: flex; flex-wrap: wrap; gap: .65rem; }
-      .home-header-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .75rem 1rem; border-radius: 999px; color: #fff; font-size: .82rem; font-weight: 800; letter-spacing: .025em; text-align: center; text-decoration: none; box-shadow: 0 4px 12px rgb(12 59 109 / 14%); }
-      .home-header-nav .nav-pictogram { margin-right: .5rem; font-size: 1.25rem; line-height: 1; }
+      .home-header-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 64px; padding: 1rem 1.4rem; border-radius: 999px; color: #fff; font-size: 1rem; font-weight: 800; letter-spacing: .025em; text-align: center; text-decoration: none; box-shadow: 0 4px 12px rgb(12 59 109 / 14%); }
+      .home-header-nav .nav-pictogram { width: 1.8rem; height: 1.8rem; flex: 0 0 auto; margin-right: .7rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
       .home-header-nav a:hover, .home-header-nav a:focus-visible { transform: translateY(-2px); outline: 3px solid #e8a34c; outline-offset: 2px; }
       .nav-explainer { background: #173b5c; }
       .nav-configurator { background: #087e8b; }
@@ -142,8 +142,9 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
         .brand img { width: clamp(5.5rem, 24vw, 8rem); height: clamp(5.5rem, 24vw, 8rem); }
         .home-header-content { padding-left: .25rem; }
         .home-header-content h1 { margin-bottom: .85rem; font-size: clamp(1.25rem, 4.5vw, 2rem); }
+        .home-header-nav .nav-pictogram { width: 1.45rem; height: 1.45rem; margin-right: .5rem; }
         .home-header-nav { gap: .4rem; }
-        .home-header-nav a { min-height: 38px; padding: .55rem .65rem; font-size: .65rem; }
+        .home-header-nav a { min-height: 50px; padding: .7rem .8rem; font-size: .75rem; }
       }
       @media (max-width: 420px) {
         .site-header { width: min(100% - 1rem, 76rem); }
