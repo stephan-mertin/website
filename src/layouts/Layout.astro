@@ -67,9 +67,9 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
         <div class="home-header-content">
           <h1>Gemeinsam die Welt entdecken,<br /><span>Begleitet Reisen</span></h1>
           <nav class="home-header-nav" aria-label="Hauptnavigation">
-            <a class="nav-explainer" href={`${base}/erklaervideo/`}>ERKLÄRVIDEO</a>
-            <a class="nav-configurator" href={`${base}/reisekonfigurator/`}>REISEKONFIGURATOR</a>
-            <a class="nav-program" href={`${base}/programm-2027/`}>PROGRAMM 2027</a>
+            <a class="nav-explainer" href={`${base}/erklaervideo/`}><span class="nav-pictogram" aria-hidden="true">🎬</span>ERKLÄRVIDEO</a>
+            <a class="nav-configurator" href={`${base}/reisekonfigurator/`}><span class="nav-pictogram" aria-hidden="true">🧭</span>REISEKONFIGURATOR</a>
+            <a class="nav-program" href={`${base}/programm-2027/`}><span class="nav-pictogram" aria-hidden="true">📅</span>PROGRAMM 2027</a>
           </nav>
         </div>
       )}
@@ -132,6 +132,7 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       .home-header-content h1 span { color: #e87524; }
       .home-header-nav { display: flex; flex-wrap: wrap; gap: .65rem; }
       .home-header-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .75rem 1rem; border-radius: 999px; color: #fff; font-size: .82rem; font-weight: 800; letter-spacing: .025em; text-align: center; text-decoration: none; box-shadow: 0 4px 12px rgb(12 59 109 / 14%); }
+      .home-header-nav .nav-pictogram { margin-right: .5rem; font-size: 1.25rem; line-height: 1; }
       .home-header-nav a:hover, .home-header-nav a:focus-visible { transform: translateY(-2px); outline: 3px solid #e8a34c; outline-offset: 2px; }
       .nav-explainer { background: #173b5c; }
       .nav-configurator { background: #087e8b; }
