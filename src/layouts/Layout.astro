@@ -143,22 +143,29 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       .brand { justify-content: center; }
       .brand img { width: 7.5rem; height: 7.5rem; object-fit: cover; }
       .home-header-content { width: 100%; min-width: 0; padding-left: 0; }
-      .home-header-nav { display: flex; flex-direction: column; align-items: center; gap: .75rem; }
+      .home-header-nav { display: flex !important; flex-direction: column !important; align-items: center; gap: .85rem; width: 100%; }
       .home-header-nav a {
         display: flex;
         flex-direction: row;
         align-items: center;
         justify-content: center;
         gap: .7rem;
-        width: min(100%, 34rem);
+        width: min(100%, 34rem) !important;
         min-height: 4.5rem;
         padding: .9rem 1.25rem;
         border-radius: 1rem;
         font-size: clamp(1.05rem, 1.7vw, 1.35rem);
         line-height: 1.2;
         text-align: center;
+        color: #fff !important;
+        text-decoration: none !important;
+        font-weight: 800;
+        box-shadow: 0 4px 12px rgb(12 59 109 / 18%);
       }
-      .home-header-nav .nav-pictogram { width: 1.8rem; height: 1.8rem; margin: 0; }
+      .home-header-nav .nav-explainer { background: #0c3b6d !important; }
+      .home-header-nav .nav-configurator { background: #269aa5 !important; }
+      .home-header-nav .nav-program { background: #e87524 !important; }
+      .home-header-nav .nav-pictogram { width: 1.8rem; height: 1.8rem; margin: 0; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
       .home-main-heading {
         width: 100%;
         margin: 1.1rem 0 0;
