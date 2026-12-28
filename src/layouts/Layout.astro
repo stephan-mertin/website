@@ -58,14 +58,16 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
   </head>
   <body class:list={{ "legal-page": page === "legal" }}>
     <header class="site-header">
-      <a class="brand" href={homeUrl} aria-label="Begleitet Reisen – Startseite">
-        <img src={`${base}/logo.jpeg`} alt="" width="200" height="200" />
-      </a>
+      <div class="home-brand-column">
+        <a class="brand" href={homeUrl} aria-label="Begleitet Reisen – Startseite">
+          <img src={`${base}/logo.jpeg`} alt="" width="200" height="200" />
+        </a>
+        {page === "home" && <h1 class="home-main-heading">Gemeinsam die Welt entdecken,<br /><span>Begleitet Reisen</span></h1>}
+      </div>
       {page !== "home" ? (
         <a class="back-link" href={homeUrl}>Zurück zur Startseite</a>
       ) : (
         <div class="home-header-content">
-          <h1>Gemeinsam die Welt entdecken,<br /><span>Begleitet Reisen</span></h1>
           <nav class="home-header-nav" aria-label="Hauptnavigation">
             <a class="nav-explainer" href={`${base}/erklaervideo/`}><svg class="nav-pictogram" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m10 9 5 3-5 3z" /></svg>ERKLÄRVIDEO</a>
             <a class="nav-configurator" href={`${base}/reisekonfigurator/`}><svg class="nav-pictogram" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8z" /></svg>REISEKONFIGURATOR</a>
@@ -127,9 +129,10 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       </script>
     )}
     <style>
-      .home-header-content { flex: 1; min-width: 0; padding-left: clamp(1rem, 4vw, 3.5rem); }
-      .home-header-content h1 { margin: 0 0 1.4rem; color: #0c3b6d; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.7rem, 3.5vw, 3.2rem); font-weight: 700; line-height: 1.12; }
-      .home-header-content h1 span { color: #e87524; }
+      .home-brand-column { display: flex; flex-direction: column; align-items: flex-start; flex: 0 0 auto; max-width: 48%; }
+      .home-main-heading { margin: 1rem 0 0; color: #0c3b6d; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 3.8vw, 3.6rem); font-weight: 400; line-height: .96; letter-spacing: -.055em; }
+      .home-main-heading span { color: #e87524; font-style: italic; }
+      .home-header-content { flex: 1; min-width: 0; padding-left: clamp(1rem, 3vw, 2.5rem); }
       .home-header-nav { display: flex; flex-wrap: wrap; gap: .65rem; }
       .home-header-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 64px; padding: 1rem 1.4rem; border-radius: 999px; color: #fff; font-size: 1rem; font-weight: 800; letter-spacing: .025em; text-align: center; text-decoration: none; box-shadow: 0 4px 12px rgb(12 59 109 / 14%); }
       .home-header-nav .nav-pictogram { width: 1.8rem; height: 1.8rem; flex: 0 0 auto; margin-right: .7rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -140,8 +143,9 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       @media (max-width: 760px) {
         .site-header { min-height: auto; align-items: center; gap: .8rem; padding-block: 1rem; }
         .brand img { width: clamp(5.5rem, 24vw, 8rem); height: clamp(5.5rem, 24vw, 8rem); }
+        .home-brand-column { max-width: 48%; }
+        .home-main-heading { margin-top: .65rem; font-size: clamp(1.25rem, 4.5vw, 2rem); line-height: .98; }
         .home-header-content { padding-left: .25rem; }
-        .home-header-content h1 { margin-bottom: .85rem; font-size: clamp(1.25rem, 4.5vw, 2rem); }
         .home-header-nav .nav-pictogram { width: 1.45rem; height: 1.45rem; margin-right: .5rem; }
         .home-header-nav { gap: .4rem; }
         .home-header-nav a { min-height: 50px; padding: .7rem .8rem; font-size: .75rem; }
@@ -149,6 +153,8 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       @media (max-width: 420px) {
         .site-header { width: min(100% - 1rem, 76rem); }
         .home-header-nav { flex-direction: column; align-items: stretch; }
+        .home-brand-column { max-width: 46%; }
+        .home-main-heading { font-size: clamp(1.1rem, 4vw, 1.5rem); }
       }
       .visitor-counter {
         color: #0c3b6d;
