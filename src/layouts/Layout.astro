@@ -67,6 +67,7 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
         <a class="back-link" href={homeUrl}>Zurück zur Startseite</a>
       ) : (
         <div class="home-header-content">
+          <img class="new-year-welcome-image" src={`${base}/Screenshot_20261228_212625_ChatGPT.jpg`} alt="Willkommen 2027 – Gemeinsam die Welt entdecken" width="1405" height="1080" />
           <nav class="home-header-nav" aria-label="Hauptnavigation">
             <a class="nav-explainer" href={`${base}/erklaervideo/`}><svg class="nav-pictogram" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m10 9 5 3-5 3z" /></svg>ERKLÄRVIDEO</a>
             <a class="nav-configurator" href={`${base}/reisekonfigurator/`}><svg class="nav-pictogram" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8z" /></svg>REISEKONFIGURATOR</a>
@@ -143,6 +144,7 @@ const socialImageUrl = new URL(`${base}${image}`, siteUrl);
       .brand { justify-content: center; }
       .brand img { width: 7.5rem; height: 7.5rem; object-fit: cover; }
       .home-header-content { width: 100%; min-width: 0; padding-left: 0; }
+      .new-year-welcome-image { display: block; width: min(100%, 52rem); height: auto; margin: 0 auto 1rem; border-radius: 1rem; }
       .home-header-nav { display: flex !important; flex-direction: column !important; align-items: center; gap: .85rem; width: 100%; }
       .home-header-nav a {
         display: flex;
